@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Meet Daisy</title>
+<style>
+  :root {
+    --ink: #2b2722;
+    --ink-soft: #6b6258;
+    --paper: #faf7f1;
+    --card: #ffffff;
+    --gold: #d9a521;
+    --gold-soft: #f6e9c4;
+    --sage: #7c9473;
+    --sage-soft: #e6ede2;
+    --line: #ece5d8;
+    --shadow: 0 1px 2px rgba(43,39,34,.04), 0 8px 24px rgba(43,39,34,.06);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 28px;
+  }
+
+  /* ---- Hero ---- */
+  header {
+    text-align: center;
+    padding: 88px 28px 64px;
+  }
+
+  .mark {
+    font-size: 40px;
+    line-height: 1;
+    margin-bottom: 22px;
+  }
+
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 52px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    line-height: 1.05;
+  }
+
+  h1 .accent { color: var(--gold); }
+
+  .tagline {
+    margin: 20px auto 0;
+    max-width: 540px;
+    font-size: 19px;
+    color: var(--ink-soft);
+  }
+
+  /* ---- Sections ---- */
+  section { padding: 40px 0; }
+
+  .eyebrow {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--sage);
+    margin-bottom: 18px;
+  }
+
+  h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: -0.3px;
+    margin-bottom: 8px;
+  }
+
+  .lead {
+    color: var(--ink-soft);
+    font-size: 17px;
+    max-width: 600px;
+    margin-bottom: 28px;
+  }
+
+  .divider {
+    height: 1px;
+    background: var(--line);
+    border: 0;
+    max-width: 760px;
+    margin: 0 auto;
+  }
+
+  /* ---- Difference cards ---- */
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 22px 22px 24px;
+    box-shadow: var(--shadow);
+  }
+
+  .card .ico {
+    font-size: 22px;
+    margin-bottom: 12px;
+    display: block;
+  }
+
+  .card h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+
+  .card p {
+    font-size: 14.5px;
+    color: var(--ink-soft);
+  }
+
+  /* ---- Routines list ---- */
+  .routines {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+
+  .routine {
+    display: flex;
+    align-items: baseline;
+    gap: 18px;
+    padding: 16px 24px;
+    border-top: 1px solid var(--line);
+  }
+
+  .routine:first-child { border-top: 0; }
+
+  .routine .when {
+    flex: 0 0 116px;
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: .3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    padding-top: 2px;
+  }
+
+  .routine .body strong {
+    font-size: 15.5px;
+    font-weight: 700;
+    display: block;
+  }
+
+  .routine .body span {
+    font-size: 14.5px;
+    color: var(--ink-soft);
+  }
+
+  /* ---- Senses chips ---- */
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .chip {
+    background: var(--sage-soft);
+    border: 1px solid #d8e2d1;
+    color: #43533c;
+    border-radius: 999px;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  /* ---- Future callout ---- */
+  .future {
+    background: linear-gradient(135deg, var(--gold-soft), #fdf6e3);
+    border: 1px solid #efe0b4;
+    border-radius: 16px;
+    padding: 32px 30px;
+    text-align: center;
+  }
+
+  .future h2 { margin-bottom: 10px; }
+
+  .future p {
+    color: #7a6a3e;
+    font-size: 16.5px;
+    max-width: 540px;
+    margin: 0 auto;
+  }
+
+  footer {
+    text-align: center;
+    padding: 40px 28px 70px;
+    color: var(--ink-soft);
+    font-size: 13.5px;
+  }
+
+  footer .dot { color: var(--gold); padding: 0 8px; }
+
+  @media (max-width: 600px) {
+    header { padding: 60px 24px 44px; }
+    h1 { font-size: 40px; }
+    .tagline { font-size: 17px; }
+    .grid { grid-template-columns: 1fr; }
+    .routine { flex-direction: column; gap: 4px; }
+    .routine .when { flex-basis: auto; }
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <div class="mark">🌼</div>
+    <h1>Meet <span class="accent">Daisy</span></h1>
+    <p class="tagline">A personal AI that runs around the clock — with memory, a connection to my real tools, and work she does on her own.</p>
+  </header>
+
+  <hr class="divider">
+
+  <div class="wrap">
+
+    <section>
+      <span class="eyebrow">The one-liner</span>
+      <h2>Not a chatbot I open and close</h2>
+      <p class="lead">Daisy is a Claude AI living 24/7 on a Mac Mini in my apartment. She's always on, she remembers my life, and she texts me through Telegram. I approve or flag things just by reacting to her messages with an emoji.</p>
+      <div class="grid">
+        <div class="card">
+          <span class="ico">⏰</span>
+          <h3>Always running</h3>
+          <p>A background session that never closes — not a website I log into.</p>
+        </div>
+        <div class="card">
+          <span class="ico">🧠</span>
+          <h3>Persistent memory</h3>
+          <p>She remembers my projects, people, and preferences across every conversation.</p>
+        </div>
+        <div class="card">
+          <span class="ico">🔗</span>
+          <h3>Wired to my tools</h3>
+          <p>Todoist, Calendar, Gmail, Drive, iMessage — she acts in the apps I actually use.</p>
+        </div>
+        <div class="card">
+          <span class="ico">👍</span>
+          <h3>Emoji approvals</h3>
+          <p>She sends a draft, I react 👍 to send, ✍️ to save, 🔥 to flag. No typing.</p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <section>
+      <span class="eyebrow">On a schedule</span>
+      <h2>Work she does without me asking</h2>
+      <p class="lead">Daisy wakes herself up to do these — they just show up.</p>
+      <div class="routines">
+        <div class="routine">
+          <div class="when">Each morning</div>
+          <div class="body"><strong>Morning briefing</strong><span>The day ahead, calendar and tasks — plus a line on last night's sleep from my Oura Ring.</span></div>
+        </div>
+        <div class="routine">
+          <div class="when">7:05 AM</div>
+          <div class="body"><strong>Inbound sweep</strong><span>Pulls my recent texts and emails into one triaged "here's what came in" list.</span></div>
+        </div>
+        <div class="routine">
+          <div class="when">Tue evening</div>
+          <div class="body"><strong>Wednesday prep nudge</strong><span>Warns me when Wednesday morning is packed and does the bedtime math.</span></div>
+        </div>
+        <div class="routine">
+          <div class="when">Thursday</div>
+          <div class="body"><strong>Weekly checks</strong><span>Confirms our community-group host has posted, and recaps my AI usage for the week.</span></div>
+        </div>
+        <div class="routine">
+          <div class="when">Saturday</div>
+          <div class="body"><strong>Reply nudges</strong><span>Reminds me about messages I still owe people.</span></div>
+        </div>
+        <div class="routine">
+          <div class="when">Sunday</div>
+          <div class="body"><strong>Week ahead + review</strong><span>4–6 blind-spots for the week, plus a styled review of the week behind me saved to Drive.</span></div>
+        </div>
+        <div class="routine">
+          <div class="when">Monthly</div>
+          <div class="body"><strong>Monthly review</strong><span>The same idea, zoomed out — patterns and trajectory instead of week to week.</span></div>
+        </div>
+        <div class="routine">
+          <div class="when">Twice daily</div>
+          <div class="body"><strong>Award-flight watcher</strong><span>Scans for business-class award seats I can book with my points.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <section>
+      <span class="eyebrow">Her senses</span>
+      <h2>Things I've taught her to do</h2>
+      <p class="lead">Each of these is a capability we added over time so she could reach further into my world.</p>
+      <div class="chips">
+        <span class="chip">📱 Send &amp; read my texts</span>
+        <span class="chip">📨 Download email attachments</span>
+        <span class="chip">🔍 Search texts &amp; email by person</span>
+        <span class="chip">💤 Read my Oura sleep data</span>
+        <span class="chip">📅 Manage my calendar</span>
+        <span class="chip">✅ Run my task list</span>
+        <span class="chip">🗂️ Save work to Drive</span>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <section>
+      <div class="future">
+        <span class="eyebrow">Where she's headed</span>
+        <h2>From assistant to Chief of Staff</h2>
+        <p>Today Daisy handles the tasks. Next, I'm growing her into a thinking partner — one that gives me counsel and catches my blind spots before I walk into them.</p>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    Daisy <span class="dot">·</span> a personal AI, always on
+  </footer>
+
+</body>
+</html>
